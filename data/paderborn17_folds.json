@@ -1,0 +1,164 @@
+{
+  "official_source_url": "https://mb.uni-paderborn.de/en/kat/main-research/datacenter/bearing-datacenter",
+  "official_zenodo_url": "https://doi.org/10.5281/zenodo.15845309",
+  "fs": 64000.0,
+  "win_len": 8192,
+  "n_classes": 3,
+  "class_names": {
+    "0": "Healthy_Bearing",
+    "1": "Outer_Race_Real_Damage",
+    "2": "Inner_Race_Real_Damage"
+  },
+  "n_windows": 7710,
+  "per_bearing_windows": {
+    "K001": 450,
+    "K002": 462,
+    "K003": 414,
+    "K004": 462,
+    "K005": 438,
+    "K006": 450,
+    "KA04": 468,
+    "KA15": 474,
+    "KA16": 462,
+    "KA22": 444,
+    "KA30": 468,
+    "KI04": 450,
+    "KI14": 456,
+    "KI16": 444,
+    "KI17": 444,
+    "KI18": 462,
+    "KI21": 462
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "K003",
+        "K004",
+        "K005",
+        "KA16",
+        "KA22",
+        "KA30",
+        "KI04",
+        "KI14",
+        "KI16",
+        "KI21"
+      ],
+      "val": [
+        "K002",
+        "KA15",
+        "KI18"
+      ],
+      "test": [
+        "K001",
+        "K006",
+        "KA04",
+        "KI17"
+      ]
+    },
+    {
+      "fold": 1,
+      "train": [
+        "K001",
+        "K004",
+        "K005",
+        "K006",
+        "KA04",
+        "KA22",
+        "KA30",
+        "KI14",
+        "KI16",
+        "KI17"
+      ],
+      "val": [
+        "K003",
+        "KA16",
+        "KI04",
+        "KI21"
+      ],
+      "test": [
+        "K002",
+        "KA15",
+        "KI18"
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "K001",
+        "K002",
+        "K005",
+        "K006",
+        "KA04",
+        "KA15",
+        "KA30",
+        "KI16",
+        "KI17",
+        "KI18"
+      ],
+      "val": [
+        "K004",
+        "KA22",
+        "KI14"
+      ],
+      "test": [
+        "K003",
+        "KA16",
+        "KI04",
+        "KI21"
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "K001",
+        "K002",
+        "K003",
+        "K006",
+        "KA04",
+        "KA15",
+        "KA16",
+        "KI04",
+        "KI17",
+        "KI18",
+        "KI21"
+      ],
+      "val": [
+        "K005",
+        "KA30",
+        "KI16"
+      ],
+      "test": [
+        "K004",
+        "KA22",
+        "KI14"
+      ]
+    },
+    {
+      "fold": 4,
+      "train": [
+        "K002",
+        "K003",
+        "K004",
+        "KA15",
+        "KA16",
+        "KA22",
+        "KI04",
+        "KI14",
+        "KI18",
+        "KI21"
+      ],
+      "val": [
+        "K001",
+        "K006",
+        "KA04",
+        "KI17"
+      ],
+      "test": [
+        "K005",
+        "KA30",
+        "KI16"
+      ]
+    }
+  ]
+}

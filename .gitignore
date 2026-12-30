@@ -1,0 +1,27 @@
+# Python & OS caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.DS_Store
+
+# Confidential & raw/processed datasets (NEVER commit raw waveforms or internal manifests)
+data/powertrap_raw/
+data/cwru_raw/
+data/paderborn_raw/
+data/bearing_raw/
+data/smoke_raw/
+data/powertrap6_manifest.json
+data/*.npz
+*.mat
+*.rar
+*.7z
+*.tar.gz
+
+# Generated corpora, experiment outputs & model weights
+outputs/
+*.jsonl
+*.pt
+*.pth
+*.bin
+*.safetensors
